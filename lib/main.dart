@@ -5,5 +5,5 @@ import 'package:gsheet_wrapper/module/app.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await AppInitializer.init();
-  runApp(const MyApp());
+  runApp(const MyApp()); //
 }
